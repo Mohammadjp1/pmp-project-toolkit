@@ -1,0 +1,13 @@
+ID,Risk,Probability,Impact,Score,Strategy,Owner
+R-01,Rain fade during cutover window degrades Ku-band link margins,3,4,12,Mitigate,Technical Lead
+R-02,Single-threaded vendor support - named engineer unavailable during cutover,3,5,15,Mitigate + Transfer,Project Manager
+R-03,Spare HPA unavailable if live HPA fails during parallel run or cutover,2,5,10,Mitigate,RF Engineer
+R-04,Rollback takes longer than the maintenance window,2,5,10,Mitigate,Project Manager
+R-05,Undocumented legacy service configuration discovered during migration mapping,4,3,12,Mitigate,Technical Lead
+R-06,Customer approval delays for maintenance windows,3,3,9,Mitigate,Customer Success Manager
+R-07,IP addressing / routing conflicts with existing teleport network,3,4,12,Mitigate,Network Engineer
+R-08,Key staff unavailability during cutover weekend,2,4,8,Mitigate + Accept,Project Manager
+R-09,Equipment delivery delay (supply chain / customs) on critical path,3,4,12,Mitigate + Transfer,Procurement Officer
+R-10,Adjacent-satellite / terrestrial interference on migrated carriers,2,4,8,Mitigate,RF Engineer
+R-11,Monitoring gap during platform transition - alarms not visible in NMS,3,3,9,Mitigate,NOC Manager
+R-12,Budget overrun from expedited shipping overtime or loaner equipment,2,3,6,Accept (monitored),Project Manager

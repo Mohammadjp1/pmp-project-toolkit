@@ -1,0 +1,35 @@
+ID,Name,Owner,Duration (days)
+1.0,Project Management,Project Manager,71
+1.1,Initiation and charter approval,Project Manager,9
+1.2,Planning baselines and governance setup,Project Manager,14
+1.3,Monitoring reporting and project closure,Project Manager,48
+2.0,Platform Design and Build,Technical Lead,50
+2.1,Requirements and design,Technical Lead,15
+2.1.1,Requirements capture and service inventory freeze,Technical Lead,5
+2.1.2,High-level design (HLD),Technical Lead,5
+2.1.3,Detailed design and bill of materials,Technical Lead,5
+2.2,Procurement,Procurement Officer,20
+2.2.1,Vendor selection and contract award,Procurement Officer,10
+2.2.2,Purchase orders delivery and goods-in inspection,Procurement Officer,10
+2.3,Platform build,Network Engineer,15
+2.3.1,Rack power and cabling installation,Network Engineer,5
+2.3.2,Baseband and IP platform configuration,Network Engineer,7
+2.3.3,Monitoring (NMS) integration and alarm testing,NOC Manager,3
+3.0,Migration Preparation,Technical Lead,30
+3.1,Service inventory validation and migration mapping,Technical Lead,5
+3.2,Parallel run setup (old and new platforms side by side),Network Engineer,5
+3.3,Testing,Technical Lead,10
+3.3.1,Site acceptance tests (SAT),Technical Lead,4
+3.3.2,Failover test and rollback rehearsal,Technical Lead,3
+3.3.3,Test evidence pack and defect closure,Project Manager,3
+3.4,Customer communications and window approvals,Customer Success Manager,10
+4.0,Cutover and Migration,Project Manager,5
+4.1,Pre-cutover readiness review and Go/No-Go decision (13 March 2026),Project Manager,1
+4.2,Service migration waves,Technical Lead,2
+4.2.1,Wave 1 - internal and test services (pilot),Technical Lead,1
+4.2.2,Wave 2 - all commercial customer services (14-15 March 2026),Technical Lead,1
+4.3,Post-migration validation and customer sign-off,Customer Success Manager,2
+5.0,Hypercare and Handover,NOC Manager,28
+5.1,Hypercare support (16-27 March 2026),NOC Manager,10
+5.2,As-built documentation and NOC training,Technical Lead,8
+5.3,Handover to NOC and project closure,Project Manager,10
